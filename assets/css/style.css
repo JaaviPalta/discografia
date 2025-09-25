@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'ailerons';
+    src: url('./assets/fonts/ailerons-typeface.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #4169E1;
+    color: white;
+    font-family: sans-serif;
+}
+
+.header {
+    height: 300px;
+    background-image: url(../img/atlasbanner.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.header h1 {
+    margin: 0;
+    padding: 6px;
+    color: white;
+    justify-content: center;
+    font-family: 'ailerons', sans-serif;
+}
+
+.header h2 {
+    padding: 20px;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+.canciones {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.canciones table {
+    border-spacing: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.canciones td {
+    vertical-align: center;
+    padding: 10px;
+}
+
+.canciones img {
+    margin: 0 auto;
+    padding: 0;
+    height: 100px;
+    display: block;
+}
+
+.canciones tr {
+    margin: 0;
+    padding: 0;
+}
+
+footer {
+    text-align: center;
+    height: 50px;
+    color: white; 
+    background-image: url(../img/footer2.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    margin: 0;
+}
